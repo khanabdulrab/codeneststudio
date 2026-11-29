@@ -1,0 +1,5 @@
+# Author: Abdul Khan | Date: 2026-11-29 | Purpose: Allow public search discovery and publish the canonical sitemap location. | Reference: CodeNest website fixes
+User-agent: *
+Allow: /
+
+Sitemap: https://codenest-website-sigma.vercel.app/sitemap.xml
